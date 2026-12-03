@@ -124,3 +124,29 @@ h1 {
     object-fit: cover;
     border-radius: 8px;
 }
+
+
+.menu-category ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.menu-category li {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.veg-icon {
+    color: green;
+    font-size: 14px;
+}
+
+.nonveg-icon {
+    color: red;
+    font-size: 14px;
+}
