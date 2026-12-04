@@ -1,21 +1,27 @@
 
 console.log("Welcome to Mama's cooking!");
 
-// Expand and collapse menu categories
+document.addEventListener("DOMContentLoaded", function () {
 
-const menuButtons = document.querySelectorAll(".view-menu-btn");
+    document.querySelectorAll(".view-menu-btn").forEach(function (button) {
 
-menuButtons.forEach(function(button) {
-    button.addEventListener("click", function() {
-        const itemList = button.nextElementSibling;
+        button.addEventListener("click", function () {
 
-        itemList.classList.toggle("show");
+            const menu = button.parentElement.querySelector(".category-items");
 
-        if (itemList.classList.contains("show")) {
-            button.textContent = "Show less";
-        } else {
-            button.textContent = "View all items";
-        }
+            if (!menu) {
+                console.error("Menu list not found!");
+                return;
+            }
+
+            menu.classList.toggle("show");
+
+            button.textContent = menu.classList.contains("show")
+                ? "Show less"
+                : "View all items";
+
+        });
+
     });
+
 });
-<script src="js/script.js"></script>
