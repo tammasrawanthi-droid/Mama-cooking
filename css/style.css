@@ -150,3 +150,114 @@ h1 {
     color: red;
     font-size: 14px;
 }
+
+/* FULL MENU SECTION */
+
+.full-menu {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: #FFF8E7;
+}
+
+.full-menu h2 {
+    font-size: 32px;
+    color: #31533A;
+}
+
+.menu-intro {
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.category-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.category-card h3 {
+    color: #31533A;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.category-images {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+}
+
+.category-images img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.view-menu-btn {
+    background-color: #31533A;
+    color: white;
+    border: none;
+    padding: 11px 22px;
+    border-radius: 6px;
+    margin: 18px 0;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.view-menu-btn:hover {
+    background-color: #E5A34B;
+    color: #172719;
+}
+
+.category-items {
+    display: none;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.category-items.show {
+    display: block;
+}
+
+.category-items li {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 10px;
+    border-bottom: 1px solid #eee;
+    text-align: left;
+}
+
+.veg-icon {
+    color: green;
+    font-size: 14px;
+}
+
+.nonveg-icon {
+    color: red;
+    font-size: 14px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 700px) {
+    .category-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .category-images img {
+        height: 100px;
+    }
+}
