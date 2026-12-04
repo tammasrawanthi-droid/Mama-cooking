@@ -18,3 +18,4 @@ menuButtons.forEach(function(button) {
         }
     });
 });
+<script src="js/script.js"></script>
