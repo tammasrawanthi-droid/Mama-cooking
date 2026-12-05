@@ -104,10 +104,34 @@ h1 {
     color: #31533A;
 }
 
-.menu-container {
-    display: flex;
-    justify-content: center;
-    margin-top: 30px;
+/* SPECIAL MENU GRID */
+.special-items {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.special-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.special-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.special-card h3 {
+    color: #31533A;
+    margin: 15px 0 8px;
 }
 
 .menu-card {
@@ -230,15 +254,26 @@ h1 {
     display: block;
 }
 
+
 .category-items li {
     display: flex;
-    flex-direction: row-reverse;
+    flex-direction: row;
     justify-content: space-between;
     align-items: center;
     padding: 12px 10px;
     border-bottom: 1px solid #eee;
     text-align: left;
+    gap: 10px;
 }
+
+.category-items li .menu-price {
+    margin-left: auto;
+    white-space: nowrap;
+    flex-shrink: 0;
+    color: #c58b72;
+    font-weight: bold;
+}
+
 
 .veg-icon {
     color: green;
@@ -260,4 +295,308 @@ h1 {
     .category-images img {
         height: 100px;
     }
+}
+
+/* ABOUT US SECTION */
+
+.about {
+    padding: 70px 20px;
+    background-color: #F5EBD5;
+    text-align: center;
+}
+
+.about-content {
+    max-width: 800px;
+    margin: auto;
+}
+
+.about h2 {
+    font-size: 32px;
+    color: #31533A;
+    margin-bottom: 25px;
+}
+
+.about p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #444;
+    margin-bottom: 15px;
+}
+
+/* CONTACT SECTION */
+
+.contact {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #FFF8E7;
+}
+
+.contact h2 {
+    font-size: 32px;
+    color: #31533A;
+}
+
+.contact-intro {
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.contact-card {
+    background-color: white;
+    padding: 25px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.contact-card h3 {
+    color: #31533A;
+    margin-bottom: 12px;
+}
+
+.contact-card p {
+    color: #555;
+    line-height: 1.6;
+}/* FOOTER */
+.footer {
+    background-color: #31533A;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.footer p {
+    margin: 8px 0;
+    font-size: 14px;
+}
+/* MOBILE RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+
+    /* Navbar */
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    /* Hero section */
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    /* Menu sections */
+    .special-items,
+    .category-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .category-card {
+        width: 90%;
+    }
+
+    /* About and Contact */
+    .about,
+    .contact {
+        padding: 45px 15px;
+    }
+
+    .contact-card {
+        width: 90%;
+    }
+}
+/* HOVER EFFECTS */
+
+.special-card,
+.category-card,
+.contact-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.special-card:hover,
+.category-card:hover,
+.contact-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+.view-menu-btn {
+    transition: background-color 0.3s ease;
+}
+
+.view-menu-btn:hover {
+    background-color: #31533A;
+    color: white;
+}
+
+nav a {
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #D98B36;
+}
+/* SMOOTH SCROLLING */
+html {
+    scroll-behavior: smooth;
+}
+
+/* LOCATION SECTION */
+
+.location-section {
+    padding: 80px 8%;
+    background-color: #171717;
+    color: white;
+}
+
+.location-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.section-subtitle {
+    color: #c58b72;
+    letter-spacing: 3px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.location-info h2 {
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.location-info > p {
+    line-height: 1.8;
+}
+
+.address-details {
+    margin-top: 30px;
+}
+
+.address-details h3 {
+    color: #c58b72;
+    margin-bottom: 12px;
+}
+
+.address-details p {
+    margin: 8px 0;
+}
+
+.location-note {
+    font-size: 12px;
+    color: #aaa;
+    margin-top: 20px;
+}
+
+.location-map {
+    height: 350px;
+    background-color: #c58b72;
+    border-radius: 15px;
+    position: relative;
+    overflow: hidden;
+}
+
+.map-road {
+    position: absolute;
+    background-color: #f1dfd3;
+    border: 3px solid #fff;
+    border-radius: 20px;
+}
+
+.road-one {
+    width: 120%;
+    height: 35px;
+    top: 40%;
+    left: -10%;
+    transform: rotate(-25deg);
+}
+
+.road-two {
+    width: 35px;
+    height: 120%;
+    left: 55%;
+    top: -10%;
+    transform: rotate(25deg);
+}
+
+.road-three {
+    width: 120%;
+    height: 25px;
+    top: 75%;
+    left: -10%;
+    transform: rotate(15deg);
+}
+
+.map-marker {
+    position: absolute;
+    top: 35%;
+    left: 30%;
+    background: white;
+    color: #222;
+    padding: 15px 20px;
+    border-radius: 10px;
+    text-align: center;
+    z-index: 2;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.map-marker span {
+    font-size: 28px;
+}
+
+.map-marker h3 {
+    font-size: 16px;
+    margin: 5px 0;
+}
+
+.map-marker p {
+    font-size: 12px;
+}
+
+.map-label {
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    color: white;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .location-container {
+        grid-template-columns: 1fr;
+    }
+
+    .location-info h2 {
+        font-size: 28px;
+    }
+
+    .location-map {
+        height: 280px;
+    }
+
 }
